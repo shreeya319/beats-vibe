@@ -16,7 +16,8 @@ import {
     AtSign,
 } from "lucide-react"
 
-const API = "http://localhost:5000/api/settings"
+const API = `${import.meta.env.VITE_API_URL || "http://localhost:5000/api"}/settings`
+
 
 function AdminSettings() {
     const [settingsId, setSettingsId] = useState(null)
